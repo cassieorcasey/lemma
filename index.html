@@ -10,7 +10,8 @@
 <meta name="apple-mobile-web-app-title" content="Lemma">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="theme-color" content="#dfeaeb">
+<meta name="theme-color" content="#dfeaeb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121a1d" media="(prefers-color-scheme: dark)">
 <meta name="color-scheme" content="light only">
 <style>
   :root {
@@ -31,7 +32,28 @@
     --amber-bg: rgba(217, 138, 60, 0.15); --amber-ink: #7c420e;
     --card-edge: inset 0 1px 0 rgba(255, 255, 255, 0.85), 0 0 0 1px rgba(129, 149, 159, 0.22), 0 8px 24px rgba(36, 50, 55, 0.06);
     --heat0: #e3edef; --heat1: #c7d8df; --heat2: #a5bec1; --heat3: #6c838d; --heat4: #243237;
-    color-scheme: light only;
+    color-scheme: light dark;
+  }
+  /* Tema gelap: otomatis mengikuti perangkat */
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --page: #121a1d;
+      --page-grad: radial-gradient(120% 80% at 15% 0%, #1b272b 0%, transparent 60%), linear-gradient(180deg, #121a1d 0%, #0e1517 100%);
+      --card: #1a2428; --card-grad: linear-gradient(165deg, #1d282c 0%, #172024 100%);
+      --ink: #e3edef; --soft: #a9bcc3; --faint: #82969e;
+      --seg: #243237; --seg-on: #34474e; --tab-on: #34474e; --nav: rgba(18, 26, 29, 0.80);
+      --accent: #dfeaeb; --accent-hover: #c7d8df; --accent-ink: #172024;
+      --accent-grad: linear-gradient(135deg, #e3edef 0%, #c7d8df 58%, #a5bec1 100%);
+      --glass-hi: inset 0 1px 0 rgba(255, 255, 255, 0.35); --glass-drop: 0 4px 14px rgba(0, 0, 0, 0.4);
+      --prog-grad: linear-gradient(90deg, #e3edef 0%, #a5bec1 52%, #6c838d 100%);
+      --bar0: #e3edef; --bar1: #a5bec1; --bar2: #6c838d;
+      --pulse: #5c737d;
+      --rest: #6c838d; --rest-bar: #34474e; --line: rgba(227, 237, 239, 0.12);
+      --warn: #e0a066; --danger: #f08a8a; --danger-bg: rgba(240, 138, 138, 0.14); --danger-ink: #2a0d0d;
+      --amber-bg: rgba(217, 138, 60, 0.2); --amber-ink: #f0bd85;
+      --card-edge: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 0 0 1px rgba(227, 237, 239, 0.08), 0 8px 24px rgba(0, 0, 0, 0.3);
+      --heat0: #1d282c; --heat1: #2c3d43; --heat2: #4a6169; --heat3: #8aa2ab; --heat4: #e3edef;
+    }
   }
   * { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; overflow-x: hidden; background-color: var(--page); }
